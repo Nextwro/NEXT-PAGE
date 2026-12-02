@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NEXTpage // RETRO-OS · LD2410S</title>
+  <link rel="icon" type="image/png" href="/static/logo_next_phosphor.png">
+  <link rel="stylesheet" href="/static/style.css?v=3">
+</head>
+<body>
+  <div class="crt" aria-hidden="true"></div>
+  <div class="container">
+    <header class="top">
+      <div class="brand">
+        <img src="/static/logo_next_phosphor.png" alt="NEXT team emblem" class="brand-logo">
+        <div class="brand-line">
+          <span class="mark">NEXT<span class="blink">_</span>PAGE</span>
+          <span class="brand-caption">RETRO STATION // BASE 02</span>
+        </div>
+      </div>
+      <div class="tools">
+        <span id="mode" class="mode">REAL SENSOR</span>
+        <span id="conn" class="status offline">WAITING FOR SENSOR</span>
+        <button id="themeToggle" type="button" title="Switch green or amber phosphor">PHOSPHOR: <span id="themeName">GREEN</span></button>
+      </div>
+    </header>
+    <main>
+      <section class="frame mainframe" aria-live="polite">
+        <div class="frame-label">[ READING BEHAVIOUR // EXPERIMENTAL ESTIMATE ]</div>
+        <div class="hero-icon">[<span id="heroIcon">·</span>]</div>
+        <div id="presenceLine" class="presence-line">HUMAN PRESENCE: --</div>
+        <h1 id="heroTitle">WAITING FOR SENSOR</h1>
+        <p id="heroSubtitle">STARTING TELEMETRY...</p>
+        <div class="progress-track" role="presentation"><div id="progressBar" class="progress-bar"></div></div>
+        <div class="method-notice">MOVEMENT PROXY FROM DISTANCE CHANGES · READING IS NOT CONFIRMED</div>
+      </section>
+      <section class="metrics">
+        <div class="frame metric">
+          <div class="frame-label">TARGET DISTANCE</div>
+          <div class="metric-value" id="distance">--</div>
+          <small>METRES / m</small>
+        </div>
+        <div class="frame metric">
+          <div class="frame-label">PRESENCE</div>
+          <div class="metric-value smaller" id="presence">--</div>
+          <small>DETECTED / CLEAR</small>
+        </div>
+        <div class="frame metric">
+          <div class="frame-label">MOVEMENT INDEX</div>
+          <div class="metric-value" id="movementScore">--</div>
+          <small id="movementCategory">ESTIMATED · NOT A FOCUS %</small>
+        </div>
+        <div class="frame metric">
+          <div class="frame-label">RADAR OUTPUT</div>
+          <div class="metric-value smaller" id="frameFormat">--</div>
+          <small>MINIMAL / STANDARD</small>
+        </div>
+      </section>
+      <section class="lower">
+        <div class="frame terminal">
+          <div class="frame-label">[ SYSTEM CONSOLE ]</div>
+          <p><span class="prompt">&gt;</span> NEXTpage Reading Ecosystem</p>
+          <p><span class="prompt">&gt;</span> COMPUTER: RASPBERRY PI 5</p>
+          <p><span class="prompt">&gt;</span> RADAR: HLK-LD2410S / UART <span id="baud">115200</span></p>
+          <p><span class="prompt">&gt;</span> BACKUP UNIT: RETRO EDITION</p>
+          <p><span class="prompt">&gt;</span> PORT: <span id="port">--</span> · TARGET CODE: <span id="statusCode">--</span></p>
+          <p><span class="prompt">&gt;</span> SENSOR: <span id="consoleStatus">WAITING...</span></p>
+          <p><span class="prompt">&gt;</span> LAST REPORT: <span id="lastSeen">--</span></p>
+          <p><span class="prompt">&gt;</span> SMART BOOKMARK: NOT YET CONNECTED</p>
+          <p><span class="prompt">&gt;</span> <span class="blink">█</span></p>
+        </div>
+        <div class="frame notes">
+          <div class="frame-label">[ READING STATE GUIDE ]</div>
+          <p><span class="legend-dot">■</span> RELAXED READING <span class="muted">— stable distance</span></p>
+          <p><span class="legend-dot">■</span> RESTLESS READING <span class="muted">— some distance changes</span></p>
+          <p><span class="legend-dot">■</span> POSSIBLE LOW FOCUS <span class="muted">— greater distance changes</span></p>
+          <p class="tiny">EXPERIMENTAL ONLY: The radar cannot confirm reading or measure concentration. Estimates require calibration and user validation.</p>
+          <div class="timestamp" id="clock">--:--:--</div>
+        </div>
+      </section>
+    </main>
+    <footer><span>NEXTpage // WORLD ROBOT OLYMPIAD</span><span>© TEAM NEXT · MMM ACADEMY</span></footer>
+  </div>
+  <script src="/static/app.js?v=3"></script>
+</body>
+</html>

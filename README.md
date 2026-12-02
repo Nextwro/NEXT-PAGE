@@ -124,7 +124,7 @@ NEXTflex es una actividad complementaria de NEXTpage para atraer visitantes al s
 
 **Nota técnica:** actualmente existen capturas de código en el repositorio. Iremos incorporando los **archivos fuente originales y probados** del marcapáginas y la estación, además de sus instrucciones de instalación, para que el proyecto pueda reproducirse.
 
-### Nuestro camino a la final internacional
+**Prototipo secundario (opcional):** [Estación retro de respaldo — Raspberry Pi 5 + LD2410S](./backup-station/retro-ld2410s/)\n\n### Nuestro camino a la final internacional
 
 En septiembre de 2026 conseguimos el título de **campeones de España de WRO Future Innovators Senior**. Nuestro siguiente reto es representar a España en la **final internacional de Puerto Rico, del 8 al 10 de diciembre de 2026**.
 
@@ -184,7 +184,7 @@ NEXTflex is a complementary activity designed to engage visitors at the internat
 
 **Source-code note:** the repository currently includes screenshots of code. We will add the **original, hardware-tested editable code** for the bookmark and home station with reproducible setup instructions.
 
-### Our journey to the international final
+**Optional backup prototype:** [Retro backup station — Raspberry Pi 5 + LD2410S](./backup-station/retro-ld2410s/)\n\n### Our journey to the international final
 
 In September 2026, we became **Spanish national champions in WRO Future Innovators Senior**. We are now preparing to represent Spain at the **WRO international final in Puerto Rico, 8–10 December 2026**.
 
