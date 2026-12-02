@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+mmwave_state.json
+mmwave_state.json.tmp
+.env
+*.log
